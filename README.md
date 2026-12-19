@@ -1,2 +1,16 @@
 # Local-LLM-Bench
-Local LLM Benchmark
+
+Local LLM benchmarks for tool use and agentic coding under an 8 GiB GPU memory budget.
+
+## Model and engine comparison
+
+| Model | Engine | Best documented coding outcome |
+| --- | --- | --- |
+| Qwen4-35B-A3B GSQ-RCO IQ3_XXS | Strata | Near-128K OpenCode run completed in 220.2 s, with 9/9 acceptance checks |
+| Qwen4-35B-A3B GSQ-RCO IQ3_XXS | 1Cat-vLLM | Near-128K OpenCode run completed in 1,668.4 s, with 9/9 acceptance checks |
+| Qwen4-35B-A3B NVFP4 | vLLM | Near-128K OpenCode run reached its 1,700 s deadline, with 7/9 acceptance checks |
+| Qwen4-35B-A3B NVFP4 | SGLang | 48K OpenCode run completed in 929.8 s, with 9/9 acceptance checks |
+
+The configurations differ in GPU, checkpoint format, and offloading. The SGLang completion also used a shorter starting history. The detailed comparison records the memory peaks, cold and cached prompt results, compaction behavior, and unsuccessful attempts. [Model and engine benchmark history](benchmarks/qwen4-model-engine-history.md)
+
+The tuned two-slot Strata profile reached 36.5 aggregate output tok/s on paired 4K requests and completed two simultaneous 121K-token tool calls. [Strata 8 GiB concurrency benchmark](benchmarks/strata-8gib.md)
