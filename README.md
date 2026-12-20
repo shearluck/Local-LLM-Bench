@@ -16,3 +16,5 @@ The configurations differ in GPU, checkpoint format, and offloading. The SGLang 
 The tuned two-slot Strata profile reached 36.5 aggregate output tok/s on paired 4K requests and completed two simultaneous 121K-token tool calls. [Strata 8 GiB concurrency benchmark](benchmarks/strata-8gib.md)
 
 Cascade 3 was also tested under the 8 GiB cap. The vLLM attempts failed during startup, and the native Strata importer rejected the model architecture. [Cascade 3 compatibility and startup results](benchmarks/nemotron-cascade-3.md)
+
+With a 384 MiB VRAM reserve, single-slot MTP raised 4K coding decode from 70.6 to 79.2 tok/s and lowered total request time from 7.12 to 6.56 seconds. [Strata MTP benchmark](benchmarks/strata-mtp-8gib.md)
