@@ -24,3 +24,9 @@ With a 384 MiB VRAM reserve, single-slot MTP raised 4K coding decode from 70.6 t
 On a physical 8 GiB RTX 3070, Strata decoded at **141.8 tok/s** after **44.45 s to first content** with 128,036 input tokens. The recommended profile peaked at 7.23 GiB and passed three short OpenCode trials with a median of 118.59 s. A separate long-history session compacted and passed in 162.2 s. This run used a different coding task from the comparison above.
 
 [Settings, prefill borrowing, cache reuse and parallel MTP](benchmarks/strata-rtx3070-128k.md) · [Request measurements](benchmarks/strata-rtx3070-128k.csv)
+
+## OpenCode startup and Strata tuning
+
+All 30 OpenCode trials passed the Reading Shelf checks on the RTX 3070. Reusing installed dependencies reduced median CLI task time from **116.24 s to 36.09 s** across three trials per configuration. Two subsequent attachments to an already running server had a median of **31.78 s**. In a separate long-history comparison, an explicit session title skipped a 120,085-token title request.
+
+[Client timing, engine settings and parallel agents](benchmarks/opencode-strata-tuning.md) · [Synthetic request measurements](benchmarks/opencode-strata-tuning.csv)
