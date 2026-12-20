@@ -14,3 +14,5 @@ Local LLM benchmarks for tool use and agentic coding under an 8 GiB GPU memory b
 The configurations differ in GPU, checkpoint format, and offloading. The SGLang completion also used a shorter starting history. The detailed comparison records the memory peaks, cold and cached prompt results, compaction behavior, and unsuccessful attempts. [Model and engine benchmark history](benchmarks/qwen4-model-engine-history.md)
 
 The tuned two-slot Strata profile reached 36.5 aggregate output tok/s on paired 4K requests and completed two simultaneous 121K-token tool calls. [Strata 8 GiB concurrency benchmark](benchmarks/strata-8gib.md)
+
+Cascade 3 was also tested under the 8 GiB cap. The vLLM attempts failed during startup, and the native Strata importer rejected the model architecture. [Cascade 3 compatibility and startup results](benchmarks/nemotron-cascade-3.md)
