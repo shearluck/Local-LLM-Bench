@@ -36,3 +36,9 @@ All 30 OpenCode trials passed the Reading Shelf checks on the RTX 3070. Reusing 
 On an RTX 2000 Ada with an 8 GiB working budget, batch multi-token prediction (MTP) raised two-slot throughput from **38.72 to 42.90 combined tokens/s**. One slot finished paired requests fastest at **46.61 tokens/s**. Two slots delivered the second response’s first content about two seconds sooner.
 
 [Results and methods](benchmarks/strata-batch-mtp.md) · [Concurrent request pairs](benchmarks/strata-batch-mtp-pairs.csv) · [OpenCode turns](benchmarks/strata-batch-mtp-runs.csv)
+
+## Pi and OpenCode on TodoMVC
+
+Both clients passed all eight turns on single-slot Strata. Pi averaged **62.11 output tokens/s** end to end and OpenCode averaged **59.51**. OpenCode finished in **131.32 s** on average versus **138.77 s** for Pi. Peak input reached 30,085 tokens with 128K configured.
+
+[Client comparison and methodology](benchmarks/pi-opencode-strata.md) · [Per-turn measurements](benchmarks/pi-opencode-strata.csv)
