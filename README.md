@@ -30,3 +30,9 @@ On a physical 8 GiB RTX 3070, Strata decoded at **141.8 tok/s** after **44.45 s 
 All 30 OpenCode trials passed the Reading Shelf checks on the RTX 3070. Reusing installed dependencies reduced median CLI task time from **116.24 s to 36.09 s** across three trials per configuration. Two subsequent attachments to an already running server had a median of **31.78 s**. In a separate long-history comparison, an explicit session title skipped a 120,085-token title request.
 
 [Client timing, engine settings and parallel agents](benchmarks/opencode-strata-tuning.md) · [Synthetic request measurements](benchmarks/opencode-strata-tuning.csv)
+
+## Batch MTP and parallel OpenCode agents
+
+On an RTX 2000 Ada with an 8 GiB working budget, batch multi-token prediction (MTP) raised two-slot throughput from **38.72 to 42.90 combined tokens/s**. One slot finished paired requests fastest at **46.61 tokens/s**. Two slots delivered the second response’s first content about two seconds sooner.
+
+[Results and methods](benchmarks/strata-batch-mtp.md) · [Concurrent request pairs](benchmarks/strata-batch-mtp-pairs.csv) · [OpenCode turns](benchmarks/strata-batch-mtp-runs.csv)
