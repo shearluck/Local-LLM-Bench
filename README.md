@@ -48,3 +48,9 @@ Both clients passed all eight turns on single-slot Strata. Pi averaged **62.11 o
 All three clients passed eight short-context turns each on the RTX A4500. In a separate RTX 4000 Ada trial with more than 100K input tokens, Pi and tuned Claude Code passed all four stages and recovered the original verification word. OpenCode passed two stages. Its accessibility worker stalled. The harness dispatched the concurrent workers directly.
 
 [Short-context comparison](benchmarks/claude-code-strata.md) · [Short turns](benchmarks/claude-code-strata.csv) · [Long-context compaction and concurrency](benchmarks/long-context-clients.md) · [Long turns](benchmarks/long-context-clients.csv)
+
+## Native subagent delegation on Strata
+
+With two native subagents per session, one serving slot completed the delegated stage faster for both clients. OpenCode took **69.3 s** with one slot and **162.3 s** with two slots and batch MTP. Claude Code took **167.7 s** and **284.7 s**, respectively. All four completed trials passed the cumulative checks and stayed within the 8 GiB budget on an RTX A4000.
+
+[Native delegation results and limitations](benchmarks/native-delegation.md) · [Per-turn measurements](benchmarks/native-delegation.csv)
