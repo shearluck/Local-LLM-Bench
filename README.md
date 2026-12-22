@@ -42,3 +42,9 @@ On an RTX 2000 Ada with an 8 GiB working budget, batch multi-token prediction (M
 Both clients passed all eight turns on single-slot Strata. Pi averaged **62.11 output tokens/s** end to end and OpenCode averaged **59.51**. OpenCode finished in **131.32 s** on average versus **138.77 s** for Pi. Peak input reached 30,085 tokens with 128K configured.
 
 [Client comparison and methodology](benchmarks/pi-opencode-strata.md) · [Per-turn measurements](benchmarks/pi-opencode-strata.csv)
+
+## Claude Code, Pi and OpenCode at short and long context
+
+All three clients passed eight short-context turns each on the RTX A4500. In a separate RTX 4000 Ada trial with more than 100K input tokens, Pi and tuned Claude Code passed all four stages and recovered the original verification word. OpenCode passed two stages. Its accessibility worker stalled. The harness dispatched the concurrent workers directly.
+
+[Short-context comparison](benchmarks/claude-code-strata.md) · [Short turns](benchmarks/claude-code-strata.csv) · [Long-context compaction and concurrency](benchmarks/long-context-clients.md) · [Long turns](benchmarks/long-context-clients.csv)
