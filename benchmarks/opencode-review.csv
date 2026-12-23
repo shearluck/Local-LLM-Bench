@@ -1,0 +1,6 @@
+stage,mode,wall,peak_input,peak,output,reason_tokens,requests,on_calls,reason_calls,leaks,length_stops,hidden,expected,failed,tests,node_tests,exit,errors,bad_http,missing_usage,tasks,completed,task_overlap,recall
+1,adaptive,108.386,119637,7633,5711,2742,12,6,6,0,0,10,10,,0,15,0,0,0,0,0,0,0,
+2,adaptive,45.53,20255,7633,4524,1280,14,5,4,0,0,20,20,,0,28,0,0,0,0,0,0,0,
+3,adaptive,377.584,70179,7843,42030,23684,47,24,23,0,0,30,30,,0,78,0,0,0,0,2,2,0,
+4,adaptive,71.283,35436,7633,7614,3389,14,7,5,0,0,40,40,,0,92,0,0,0,0,0,0,0,True
+5,on,66.4,44750,7633,7929,5110,9,9,8,0,0,40,40,,0,92,0,0,0,0,0,0,0,True

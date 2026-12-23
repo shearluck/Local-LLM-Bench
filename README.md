@@ -54,3 +54,9 @@ All three clients passed eight short-context turns each on the RTX A4500. In a s
 With two native subagents per session, one serving slot completed the delegated stage faster for both clients. OpenCode took **69.3 s** with one slot and **162.3 s** with two slots and batch MTP. Claude Code took **167.7 s** and **284.7 s**, respectively. All four completed trials passed the cumulative checks and stayed within the 8 GiB budget on an RTX A4000.
 
 [Native delegation results and limitations](benchmarks/native-delegation.md) · [Per-turn measurements](benchmarks/native-delegation.csv)
+
+## OpenCode adaptive thinking and final review
+
+On the RTX 2000 Ada, adaptive thinking cut elapsed time by 40.5% and passed 39/40 checks. Always-on passed 40/40. In a separate RTX A5000 run the code passed 40/40 before and after a mandatory 66.4-second review.
+
+[Adaptive thinking](benchmarks/opencode-adaptive.md) · [Adaptive measurements](benchmarks/opencode-adaptive.csv) · [Final review](benchmarks/opencode-review.md) · [Review measurements](benchmarks/opencode-review.csv)

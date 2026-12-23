@@ -1,0 +1,9 @@
+arm,stage,on_calls,leaks,wall,output,reason_tokens,reason_chars,missing_reason_counts,reason_calls,stream_seconds,peak_input,peak,requests,tasks,completed,task_overlap,http_overlap,stream_overlap,errors,checks,tests,node_tests,hidden,expected,failed,score_readable,smoke,denied,tool_errors,recall,estimated_calls,length_stops,ttft,first_visible,bad_http,missing_usage
+ocAdaptive,1,4,0,204.409,6251,2586,11529,0,4,69.6035,119637,7704,11,0,0,0,0,0,0,1,0,15,8,10,cache-dedupe cache-resolution-ttl,True,True,,,,0,0,60.847,61.217,0,0
+ocAdaptive,2,1,0,76.397,5924,3089,11904,0,1,69.5379,24576,7613,6,0,0,0,0,0,0,1,0,34,19,20,cache-resolution-ttl,True,True,,,,0,0,1.843,39.629,0,0
+ocAdaptive,3,15,0,320.484,22429,14619,49332,0,15,263.0361,38810,7613,25,2,2,210.516,217.394,0,0,1,0,64,28,30,cache-dedupe cache-resolution-ttl,True,True,,,,0,0,5.309,26.668,0,0
+ocAdaptive,4,2,0,122.93,8059,4584,17024,0,2,94.9287,57501,7613,11,0,0,0,0,0,0,1,0,74,39,40,cache-resolution-ttl,True,True,,,True,0,0,1.257,38.707,0,0
+ocOn,1,13,0,324.005,21132,15615,59296,0,13,242.8557,119637,7708,13,0,0,0,0,0,0,0,0,16,10,10,,True,True,,,,0,2,60.061,64.142,0,0
+ocOn,2,8,0,156.142,12370,9245,34385,0,8,148.1388,46406,7617,8,0,0,0,0,0,0,0,0,36,20,20,,True,True,,,,0,0,1.122,38.066,0,0
+ocOn,3,31,0,471.107,37442,24365,78138,0,31,432.654,54514,7617,31,2,2,0,2.411,0,0,0,0,68,30,30,,True,True,,,,0,4,1.221,38.716,0,0
+ocOn,4,10,0,265.458,20769,15188,53997,0,10,249.0969,81745,7708,10,0,0,0,0,0,0,0,0,81,40,40,,True,True,,,True,0,2,1.274,38.124,0,0
