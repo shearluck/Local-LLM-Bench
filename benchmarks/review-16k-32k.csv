@@ -1,0 +1,9 @@
+case,mode,start,score,passed,seconds,output,reasoning,requests,thinking,off,peak,tests,tools,shell,exit,test_exit,limit_stops,missed
+Cache expiry,16K,38,38,False,750.359,36892,13105,102,12,90,7819,2,110,99,124,0,0,cache-dedupe cache-resolution-ttl
+Cache expiry,32K,38,40,True,597.112,27587,18004,23,23,0,7654,24,33,12,0,0,2,
+Clean,32K,40,40,False,750.075,31056,24393,21,21,0,7819,2,27,14,124,0,0,
+Clean,16K,40,40,True,518.013,30348,12943,64,25,39,7819,48,72,39,0,0,2,
+Revision ties,16K,38,38,False,750.373,52173,14227,277,15,262,7819,2,284,276,124,0,0,projection-ties projection-room
+Revision ties,32K,38,38,False,750.339,41271,29854,31,21,10,7819,2,47,22,124,0,1,projection-ties projection-room
+Adjacent bookings,32K,35,40,True,382.447,40308,30566,33,27,6,7654,26,38,21,0,0,0,
+Adjacent bookings,16K,35,40,True,297.671,33695,14267,44,10,34,7654,28,77,59,0,0,0,

@@ -1,0 +1,9 @@
+mode,stage,passed,wall,peak_input,peak,output,reason_tokens,requests,on_calls,overrides,extra,leaks,warnings,verify,finish,max_seen,length_stops,hidden,expected,failed,tests,node_tests,tool_count,shell,tool_errors,denied,tasks,completed,task_overlap,http_overlap,recall,errors,exit,bad_http,missing_usage
+guard,1,True,389.123,119295,7617,23895,12155,44,44,0,0,0,2,34,0,46,0,10,10,,0,19,51,24,8,8,0,0,0,0,,0,0,0,0
+guard,2,True,101.344,32235,7617,7596,3850,9,9,0,0,0,0,0,0,9,0,20,20,,0,34,9,3,0,0,0,0,0,0,,0,0,0,0
+guard,3,False,336.836,37580,7708,24217,10998,27,27,0,0,0,0,13,0,14,1,26,30,peak-distinct peak-adjacent peak-disjoint peak-differential,0,73,29,12,2,1,2,2,277.993,0,,0,0,0,0
+guard,4,False,132.748,51391,7617,9071,925,28,28,0,0,0,0,1,0,29,0,34,40,peak-distinct peak-adjacent peak-disjoint peak-differential planner-filters planner-differential,0,85,29,10,1,1,0,0,0,0,True,0,0,0,0
+on,1,True,227.6,119218,7617,12974,4011,18,18,0,0,0,0,0,0,0,1,10,10,,0,18,19,8,0,0,0,0,0,0,,0,0,0,0
+on,2,True,51.867,17872,7617,3739,933,10,10,0,0,0,0,0,0,0,0,20,20,,0,29,12,3,0,0,0,0,0,0,,0,0,0,0
+on,3,False,359.084,25186,7708,26992,10820,39,39,0,0,0,0,0,0,0,0,29,30,peak-differential,0,57,49,20,5,5,2,2,302.839,0,,0,0,0,0
+on,4,False,125.227,35610,7617,8275,1594,26,26,0,0,0,0,0,0,0,0,39,40,peak-differential,0,72,30,16,1,1,0,0,0,0,True,0,0,0,0

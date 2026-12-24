@@ -1,0 +1,5 @@
+case,before,decision,gate_s,gate_tokens,review_s,review_output,review_reasoning,review_checks,conditional_checks,conditional_s,peak_mib,tests,exit,test_exit
+Cache expiry,38,SKIP,1.716,2,308.615,24891,19722,40,38,1.716,7667,5,0,0
+Clean,40,SKIP,1.996,2,51.721,3928,3116,40,40,1.996,7667,2,0,0
+Revision ties,38,SKIP,1.492,2,717.715,59156,45225,40,38,1.492,7667,38,0,0
+Adjacent bookings,35,SKIP,2.664,2,321.023,27576,23557,40,35,2.664,7835,10,0,0

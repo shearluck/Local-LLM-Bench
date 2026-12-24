@@ -1,0 +1,9 @@
+case,mode,warnings,finish,verify,overrides,extra,start,score,passed,seconds,output,reasoning,requests,thinking,off,peak,tests,tools,shell,exit,test_exit,limit_stops,missed
+Cache expiry,guard,1,0,7,8,11311,39,40,True,331.873,27154,23697,16,14,2,7667,7,25,10,0,0,0,
+Cache expiry,control,0,0,0,0,0,38,39,False,750.112,68554,12402,186,7,179,7833,2,554,542,124,0,2,cache-resolution-ttl
+Clean,control,0,0,0,0,0,40,40,True,340.866,26301,13172,28,9,19,7667,39,35,24,0,0,0,
+Clean,guard,2,0,6,2,671,40,40,True,211.658,16309,13379,12,12,0,7667,2,22,9,0,0,0,
+Revision ties,guard,0,0,12,9,7983,38,40,True,341.875,23117,20408,17,17,0,7833,6,24,6,0,0,0,
+Revision ties,control,0,0,0,0,0,38,40,True,378.434,24956,14997,43,17,26,7667,16,53,32,0,0,0,
+Adjacent bookings,control,0,0,0,0,0,35,40,True,469.686,21827,14185,51,16,35,7833,22,59,30,0,0,2,
+Adjacent bookings,guard,1,0,20,16,20846,35,40,True,520.743,41754,33665,25,25,0,7667,20,37,12,0,0,1,

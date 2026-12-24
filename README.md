@@ -60,3 +60,18 @@ With two native subagents per session, one serving slot completed the delegated 
 On the RTX 2000 Ada, adaptive thinking cut elapsed time by 40.5% and passed 39/40 checks. Always-on passed 40/40. In a separate RTX A5000 run the code passed 40/40 before and after a mandatory 66.4-second review.
 
 [Adaptive thinking](benchmarks/opencode-adaptive.md) · [Adaptive measurements](benchmarks/opencode-adaptive.csv) · [Final review](benchmarks/opencode-review.md) · [Review measurements](benchmarks/opencode-review.csv)
+
+## Reasoning budgets, tool recovery and coding clients
+
+In the parallel OpenCode and Pi comparison, **Pi with always-on thinking** passed all 40 code checks, completed all four stages on time and retained the archive marker. Guarded Pi finished faster but missed the marker. OpenCode with always-on thinking passed all 40 checks after a scheduling timeout. Guarded OpenCode finished on time with 39/40. The clients ran on different GPUs, so their timings reflect both software and hardware.
+
+The first two reports below cover full coding sessions. The remaining four use a clean workspace and three independently seeded defects to measure review quality.
+
+| Report | Measurements |
+| --- | --- |
+| [OpenCode and Pi](benchmarks/opencode-pi-guard.md) | [CSV](benchmarks/opencode-pi-guard.csv) |
+| [Claude Code](benchmarks/claude-code-guard.md) | [CSV](benchmarks/claude-code-guard.csv) |
+| [OpenCode tool-loop recovery](benchmarks/opencode-loop-recovery.md) | [CSV](benchmarks/opencode-loop-recovery.csv) |
+| [16K and 32K reasoning budgets](benchmarks/review-16k-32k.md) | [CSV](benchmarks/review-16k-32k.csv) |
+| [8K reasoning budget](benchmarks/review-8k.md) | [CSV](benchmarks/review-8k.csv) |
+| [Conditional review](benchmarks/conditional-review.md) | [CSV](benchmarks/conditional-review.csv) |

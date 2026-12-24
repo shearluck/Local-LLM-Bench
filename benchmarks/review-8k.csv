@@ -1,0 +1,9 @@
+case,mode,start,score,passed,seconds,output,reasoning,requests,thinking,off,peak,tests,exit,test_exit,limit_stops,missed
+Cache expiry,bounded,39,40,True,137.765,13963,6225,35,5,30,7633,25,0,0,0,
+Cache expiry,on,39,40,True,296.503,35468,26449,24,24,0,7633,35,0,0,1,
+Clean,on,40,40,True,271.75,31772,23208,26,26,0,7843,23,0,0,0,
+Clean,bounded,40,40,True,135.495,14372,6249,28,6,22,7633,27,0,0,1,
+Revision ties,bounded,38,38,False,95.734,10005,6217,21,6,15,7633,20,0,0,0,projection-ties projection-room
+Revision ties,on,38,40,True,396.296,46477,37684,43,43,0,7633,7,0,0,0,
+Adjacent bookings,on,35,40,True,405.075,47831,37730,30,30,0,7843,20,0,0,2,
+Adjacent bookings,bounded,35,35,False,289.002,32069,6233,35,5,30,7633,2,0,0,0,free-adjacent free-grid free-differential planner-filters planner-differential
